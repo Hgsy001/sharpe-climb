@@ -14,18 +14,18 @@ const ALPHA_DEP = 1 - Math.exp(-Math.LN2 / 120);
 const BETA_DECAY = Math.exp(-Math.LN2 / 336);
 const SP_HL = 24;
 const ALPHA_SP = 1 - Math.exp(-Math.LN2 / SP_HL);
-const SP_DECAY = 0.994;
+const SP_DECAY = 1.988;
 const SP_TILT = 1.2;
 const GK_OC_COEF = 2 * Math.LN2 - 1;
 const ROBUST_NU = 1.35;
-const DRIFT_DEPTH_BETA = 1.5;
+const DRIFT_DEPTH_BETA = 0.75;
 const BETA_MIX = 0.55;
 const SHADOW_DECAY = 0.992;
 const SHADOW_CLIP = 3.0;
 const NU_COEF = 0.04;
 const S0_COEF = 0.048;
 const NU_CONF_POW = 0.8;
-const CONF_MAX = 2.4;
+const CONF_MAX = 1.2;
 
 /** Create causal state for return, covariance, stress, and persistence estimation. */
 export function createDriftState() {
